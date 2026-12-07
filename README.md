@@ -1,33 +1,15 @@
-Hi there! 👋 Welcome to my GitHub
-I'm Breno, a passionate developer and creator exploring the intersection of technology, innovation, and artificial intelligence.
+Olá! 👋 Bem-vindo(a) ao meu GitHub! Sou Breno, um desenvolvedor e criador apaixonado que explora a interseção entre tecnologia, inovação e inteligência artificial.
 
-🚀 What I Do
-I'm deeply interested in:
+🚀 O que eu faço: Tenho grande interesse em:
 
-Prompt Engineering & AI Applications - Crafting intelligent solutions with cutting-edge AI/ML technologies
-Software Development - Building elegant and scalable applications
-Open Source - Contributing to and creating tools that solve real-world problems
-Continuous Learning - Staying at the forefront of emerging technologies
-💡 Featured Projects
-🤖 Engenharia de Prompt & Aplicações IA
-A comprehensive repository exploring prompt engineering techniques and practical AI applications. This project showcases best practices in working with language models and AI-driven solutions.
+Engenharia de Prompt e Aplicações de IA - Criando soluções inteligentes com tecnologias de IA/ML de ponta. Desenvolvimento de Software - Construindo aplicações elegantes e escaláveis. Código Aberto - Contribuindo e criando ferramentas que resolvem problemas do mundo real. Aprendizado Contínuo - Mantendo-se na vanguarda das tecnologias emergentes. 💡 Projetos em Destaque 🤖 Engenharia de Prompt e Aplicações de IA Um repositório abrangente que explora técnicas de engenharia de prompt e aplicações práticas de IA. Este projeto demonstra as melhores práticas no trabalho com modelos de linguagem e soluções orientadas por IA.
 
-🛠️ Tech Stack
-I work with various technologies including:
+🛠️ Tecnologias que utilizo incluem:
 
-Languages: Python, JavaScript, and more
-AI/ML: Prompt Engineering, LLMs, Machine Learning
-Tools & Platforms: Git, VS Code, and modern development ecosystems
-📊 GitHub Stats
-GitHub Stats
+Linguagens: Python, JavaScript e mais IA/ML: Engenharia de Prompt, LLMs, Aprendizado de Máquina Ferramentas e Plataformas: Git, VS Code e ecossistemas de desenvolvimento modernos 📊 Estatísticas do GitHub
 
-🤝 Let's Connect
-I'm always excited to collaborate, discuss ideas, or help with interesting projects!
+🤝 Vamos nos conectar! Estou sempre animado para colaborar, discutir ideias ou ajudar em projetos interessantes!
 
-💬 Feel free to explore my repositories
-🤝 Open to collaboration and contributions
-📬 Get in touch for exciting opportunities
-✨ Fun Fact
-"The best way to predict the future is to build it." 🔮
+💬 Explore meus repositórios à vontade 🤝 Aberto a colaborações e contribuições 📬 Entre em contato para oportunidades incríveis ✨ Curiosidade: "A melhor maneira de prever o futuro é construí-lo." 🔮
 
-Happy coding! 🎉
+Boa programação! 🎉
